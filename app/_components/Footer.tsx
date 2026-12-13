@@ -71,6 +71,9 @@ export default function Footer() {
               <li>
                 <Link href="/Child_Protection_Policy.pdf" target="_blank">Child Protection Policy</Link>
               </li>
+              <li>
+                <Link href="/job-postings">Job Postings</Link>
+              </li>
             </ul>
           </div>
         </div>
