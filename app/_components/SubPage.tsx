@@ -5,12 +5,15 @@ import '@/app/_css/cssSubPage.css'
 
 type SubPageProps = {
   title: string
-  metaUrl: string
+  metaUrl?: string
+  children?: React.ReactNode
   noFirstLetter?: boolean
 }
 
 export default async function SubPage(props: SubPageProps) {
-  const { htmlContent } = await getContentMarkdown(props.metaUrl)
+  const htmlContent = props.metaUrl
+    ? (await getContentMarkdown(props.metaUrl)).htmlContent
+    : null
 
   return (
     <>
@@ -34,10 +37,11 @@ export default async function SubPage(props: SubPageProps) {
         </div>
       </header>
       <main className="sub bg-content">
-        <section
-          className="content-wrap has-links-dark"
-          dangerouslySetInnerHTML={{ __html: htmlContent }}
-        />
+        <section className="content-wrap has-links-dark">
+          {htmlContent
+            ? <div dangerouslySetInnerHTML={{ __html: htmlContent }} />
+            : props.children}
+        </section>
         <div className="cross">♱</div>
       </main>
     </>

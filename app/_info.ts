@@ -45,7 +45,7 @@ const events  = {
   },
   AdventGreening: {
     day: 'Sunday',
-    date: 'December 7, 2025',
+    date: 'December 7, 2026',
     events: [
       ['Greening of the Church', '4:00 PM'],
       ['Chili Cook-Off', '6:00 PM'],
@@ -53,28 +53,28 @@ const events  = {
   } as EventItem,
   AdventCaroling: {
     day: 'Sunday',
-    date: 'December 21, 2025',
+    date: 'December 22, 2026',
     events: [
       ['Caroling at Brookdale', '6:00 PM'],
     ]
   } as EventItem,
   AdventCaroling2: {
     day: 'Saturday',
-    date: 'December 20, 2024',
+    date: 'December 23, 2026',
     events: [
       ['St Lazarus Caroling', '6:00 PM'],
     ]
   } as EventItem,
   AdventLessonsAndCarols: {
     day: 'Wednesday',
-    date: 'December 24, 2025',
+    date: 'December 24, 2026',
     events: [
       ['Christmas Eve Lessons & Carols', '6:30 PM']
     ]
   } as EventItem,
   ChristmasMorning: {
     day: 'Thursday',
-    date: 'December 25, 2025',
+    date: 'December 25, 2026',
     events: [
       ['Christmas Morning Service', '9:00 AM']
     ]
@@ -190,8 +190,8 @@ const adventEvents: EventBlock = {
   show: calendar.season.name === 'Advent',
   items: [
     events.AdventGreening,
-    // events.AdventCaroling2,
     events.AdventCaroling,
+    events.AdventCaroling2,
     events.AdventLessonsAndCarols,
     events.ChristmasMorning,
   ]
